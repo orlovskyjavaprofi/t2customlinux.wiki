@@ -1,7 +1,7 @@
 # Welcome to the t2customlinux wiki!
 
 **This build contains only scripts and configs related to x86_64 platform for T2 Linux.**
-**I do not provide support, or give guarantee for the provide files, use it at your own risk!** 
+**I do not provide support, or give guarantee for the provided files, use it at your own risk!** 
 **If you need commercial support**, then contact my **[company](https://orlovskyconsulting.de/)**
 
 So what is T2 Linux? **it is highly customizable source based Linux !**
