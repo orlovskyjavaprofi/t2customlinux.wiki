@@ -1,4 +1,4 @@
-# Here just some fact about T2 Linux
+# Here just some facts about T2 Linux
 
 **Do upstream packages creators care about T2 Linux?**
 No they not! Take example **of GMP library** , this library if wrong configured **can destroy a cpu during the build!**
