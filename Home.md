@@ -18,4 +18,8 @@ I need to have my own repo, its way faster T2 tend to be "rolling out", before e
 **Why do you build own custom Linux distro?** Because its a lot of fun! ;) Additionally i fed up with major distro in enterprise world and they contracts which "lock in" my clients, Linux provides freedom of choice , that in 20 years of Linux kind of get lost.
 
 **I like your base version of T2 Linux , i need full desktop experience!**
-This is cool and thanks for using my version of T2 Linux, simply answer resources,  to build desktop Linux it is more work and more compute resources , but if you insist of it , then consider **commercial support**, then contact my company [Orlovsky Consulting GbR](https://orlovskyconsulting.de/)
+This is cool and thanks for using my version of T2 Linux, simply answer: **resources!**  
+
+To build desktop Linux it **is more work and even more compute resources** , but if you insist of it , then consider **commercial support**, then contact my company [Orlovsky Consulting GbR](https://orlovskyconsulting.de/)
+
+I need help with building of T2 Linux? If you need my help . then consider **commercial support**, then contact my company [Orlovsky Consulting GbR](https://orlovskyconsulting.de/) or just try **[free guide](https://orlovskyconsulting.de/index.php/interesting-articles/custom-t2-linux)** at my company website.
