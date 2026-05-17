@@ -6,9 +6,9 @@
 
 So what is T2 Linux? **it is highly customizable source based Linux !**
 
-**I need feature XYZ add to your baseline custom T2 Linux?** Great contact my company [Orlovsky Consulting GbR](https://orlovskyconsulting.de/) for commercial support.
+**I need feature XYZ add to your baseline custom T2 Linux?** Great contact my company **[Orlovsky Consulting GbR](https://orlovskyconsulting.de/)** for commercial support.
 
-**I have found bug issue in your scripts/configs:** Great now go to official [issues tracker for T2 Linux](https://github.com/rxrbln/t2sde/issues) and check if it fixed , if not submit your issues at theirs issue tracker!
+**I have found bug issue in your scripts/configs:** Great now go to **official [issues tracker for T2 Linux](https://github.com/rxrbln/t2sde/issues)** and check if it fixed , if not submit your issues at theirs issue tracker!
 
 **I would like to redistribute the iso which you build here, am i allowed to do it:** Yes, do it!
 
@@ -20,6 +20,6 @@ I need to have my own repo, its way faster T2 tend to be "rolling out", before e
 **I like your base version of T2 Linux , i need full desktop experience!**
 This is cool and thanks for using my version of T2 Linux, simply answer: **resources!**  
 
-To build desktop Linux it **is more work and even more compute resources** , but if you insist of it , then consider **commercial support**, then contact my company [Orlovsky Consulting GbR](https://orlovskyconsulting.de/)
+To build desktop Linux it **is more work and even more compute resources** , but if you insist of it , then consider **commercial support**, then contact my company **[Orlovsky Consulting GbR](https://orlovskyconsulting.de/)**
 
 I need help with building of T2 Linux? If you need my help . then consider **commercial support**, then contact my company [Orlovsky Consulting GbR](https://orlovskyconsulting.de/) or just try **[free guide](https://orlovskyconsulting.de/index.php/interesting-articles/custom-t2-linux)** at my company website.
