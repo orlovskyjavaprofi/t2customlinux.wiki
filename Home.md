@@ -5,6 +5,7 @@
 **If you need commercial support**, then contact my **[company](https://orlovskyconsulting.de/)**
 
 So what is T2 Linux? **it is highly customizable source based Linux !**
+
 **I need feature XYZ add to your baseline custom T2 Linux?** Great contact my company [Orlovsky Consulting GbR](https://orlovskyconsulting.de/) for commercial support.
 
 **I have found bug issue in your scripts/configs:** Great now go to official [issues tracker for T2 Linux](https://github.com/rxrbln/t2sde/issues) and check if it fixed , if not submit your issues at theirs issue tracker!
