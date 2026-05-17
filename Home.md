@@ -41,7 +41,7 @@ in order to stay like that we can't be aligned with any commercial enterprise Li
 
 **If you consider donation** for improving the current state of T2 Linux you can donate to [T2 Linux](https://t2linux.com/) project.
 
-**I have crypto and i would like to donate to your project via crypto!* 
+**I have crypto and i would like to donate to your project via crypto!** 
 Great here you go:
     **BTC:** bc1qzfjtuxc6e68kzfaexr995xtu5xjtyzmtuukvz6
     **BTC:** bc1qp98u07qm24pzvt4syl2mwqhjzx97ekdq7zu8wm
