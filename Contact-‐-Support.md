@@ -1,1 +1,2 @@
 # If you need commercial support , always **[contact via Orlovsky Consulting GbR company!](https://orlovskyconsulting.de)**
+## Besides of this commercial support, this project do not provide any support or guarantee, use provided files at your own risk!
