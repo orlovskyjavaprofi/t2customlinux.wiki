@@ -44,40 +44,78 @@ in order to stay like that we can't be aligned with any commercial enterprise Li
 **I have crypto and i would like to donate to your project via crypto!** 
 Great here you go:
     **BTC:** bc1qzfjtuxc6e68kzfaexr995xtu5xjtyzmtuukvz6
+
     **BTC:** bc1qp98u07qm24pzvt4syl2mwqhjzx97ekdq7zu8wm
+
     BTC: bc1qxsv8a7kkys0hfgkfj3yw6r56kyjcz878t3f5ky
+
     BTC: 3GiKeJ4ijE7cEZwLxXUNMomLh8eRL8bMkn
+
     BTC: 39fKHyW26xqrFJQqkTqmFVCKD1xkSuweP8
+
     BTC: 1Kdo5MeHqRXWq3tgmS9dZ9vhi1z43UTUzU
+
     BTC: bc1quvhucmgd4k553324wc7s42dlhmhzgs6yg66e2n
+
     **ETH:** 0x89895850C2346EBE3a0d693be8c7d9a52A58f15E
+
     **ETH:** 0xd15bB713385AD3eB5D3bC658A4E55001c1D4b409
+
     ETH: 0xb745e5581f26934aa721a846c408DF82b2C41326
+
     ETH(Ethereum network): 0xe6b22ee4864c10c8d90dcF1AdBdAD4aC2A46E5e7
+
     BTC: 3PsJvnFmyRbfyRzTiY24reDS4QCwp18tYq
+
     VRSC: RBL7ia5LWdpgrArDu97JqDF15cg7WZ7xma
+
     VRSC: RBrbK9uJWjaoWGEhNid6kkPYC7T2ajjhdj
+
     ETH(Base Network): 0x039e22bd49c50ef4156c7aea269483282664f80b
+
     Stellar: GCK4O37GEXYR3K6GU5NARW3CD5PRYDYE2WHWITVRJOKYPNIJJC6JM7ZK
+
     **Solana:** BT15RhmCfzmB8s8FrAEN7awVYyt6ikfXMg4SrEceKRmD
+
     USDC (Noble network): noble1spxm38w6jl4upjkgw960t72c5t7ulnc9nfvm6q
+
     USDC (Ethereum network): 0xe39dae9a6e20e3be15e20c54b4cda48750cc3cb9
+
     USDC(Ethereum network): 0xe6b22ee4864c10c8d90dcF1AdBdAD4aC2A46E5e7
+
     **USDT(Tron network):** TH1NNCnaigxC9mZZcufdbZo83LB6anjHTM
+
     **USDT(TON network):** EQD5mxRgCuRNLxKxeOjG6r14iSroLF5FtomPnet-sgP5xNJb MEMO: 160545668
+
     USDT(SOL network): H3FC5WoMjyxV1sVa6xJjiX9J6aCARwTcHqzHksFCMxEt
+
     USDT (Optimism network): 0x039e22bd49c50ef4156c7aea269483282664f80b
+
     LTC: LfX3vYyGEFyaBQoegtbgq8hDTHUgEx1Fqo
+
     LTC: ltc1qq7y0kdfazm0nv0ssq83gtt3c8948005844nsxy
+
     TRX(TRON network): TH1NNCnaigxC9mZZcufdbZo83LB6anjHTM
+
     XRP: rw2ciyaNshpHe7bCHo4bRWq6pqqynnWKQg Memo: 2596928893
+
     Polkadot: 15AiNqqNmVRMd6pV37nga53vdW3nJ6fLMFegfzn4EL3JMF4Y
+
     Polkadot: 147AiWCxPGzLgc5LAxqotyzJku6p8CNcXraNXrq8JcZ1Nkey
+
     ATOM (Cosmos network): cosmos1s2saww2day8yudlpsgpv0lnaxm52rgyzqwefen
+
     ATOM : cosmos1vp9qrwjk294caw6lnp4qy0yaduep32k49mxqsh MEMO: 89F7F73EF9C23A629EEB
+
     Cardano (ADA network): addr1v9rv60n6dnxyda7hdkkaklxkhus5awr5nv9ntplcpd6re5s2zeh60
+
     CARDANO:addr1qyzzd370zk2xzm9jczfvax9egl9txtvl7lyuavvffc9c0fwx2axpv5swnzdvsrtwlt90qgmstt88k3tywkggdd4v82cs053vhz
+
     Tron(Tron network):TMSUrtKS13Ry9eomrBhLbkvVD1T1PpinaH
+
     **Dogecoin:** D9wLEo8t4pTVZ8Xw7buxe4Hkqp3HwFMnqR
+
     BCH: 1PX78ZWkmwXkA6RzJXPcbKWWeLGECsMPnq
+
     DOGE: 9u75iDmPcP184pUeCJGSUi2topkaQBZucs
+
