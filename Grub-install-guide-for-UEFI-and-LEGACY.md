@@ -1,0 +1,1 @@
+# [Grub install guide for UEFI and LEGACY](https://orlovskyconsulting.de/index.php/interesting-articles/custom-t2-linux/grub-install-linux)
