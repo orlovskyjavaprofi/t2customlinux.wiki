@@ -2,7 +2,7 @@
 
 **This build contains only scripts and configs related to x86_64 platform for [T2 Linux](https://t2linux.com/).**
 
-**I do not provide support, or give guarantee for the provided files, use it at your own risk!** 
+**We don't provide support, or give guarantee for the provided files, use it at your own risk!** 
 
 **If you need commercial support**, then contact my **[company](https://orlovskyconsulting.de/)**
 
