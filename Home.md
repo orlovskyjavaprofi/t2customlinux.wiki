@@ -1,4 +1,4 @@
-# Welcome to the t2customlinux wiki!
+# Welcome to the t2customlinux wiki! - **BUILD BY [Orlovsky Consulting GbR](https://orlovskyconsulting.de)**
 
 **This build contains only scripts and configs related to x86_64 platform for [T2 Linux](https://t2linux.com/).**
 
