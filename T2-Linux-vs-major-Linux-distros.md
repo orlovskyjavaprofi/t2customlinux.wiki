@@ -10,4 +10,4 @@ T2 Linux is fresh and updates easy, Debian have a lot of packages to maintain, *
 # T2 Linux vs Arch
 T2 Linux dont have so called woke community, they basically technology first distro as we custom T2 Linux too, in comparison of updates **Arch is very close to stay up to date** , but some Arch devs can be considered unfriendly and even hostile.
 
-I think this is enough for comparison, final advantage **T2 Linux supports a lot of different hardware platforms.**
+## I think this is enough for comparison, final advantage **T2 Linux supports a lot of different hardware platforms, which long ago abandoned by major Linux distributions!**
