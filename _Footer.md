@@ -1,0 +1,1 @@
+**Information provided as is without any gurantee or warranty** - **[Orlovsky Consulting Gbr](https://orlovskyconsulting.de)**
