@@ -2,7 +2,7 @@
 **svn co https://svn.exactcode.de/t2/trunk t2-trunk**
 
 Then you can clone my custom config repo and **compare and apply/change all desc files with upstream** , i recommend build per one package:
-like following:** ./scripts/Build-Target -cfg system -job 5-packagename**
+like following: **./scripts/Build-Target -cfg system -job 5-packagename**
 
 **[In any case read my free guide how to build t2 linux](https://orlovskyconsulting.de/index.php/interesting-articles/custom-t2-linux/tech-guide-building-custom-linux)**
 
