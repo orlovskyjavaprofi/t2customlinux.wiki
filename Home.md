@@ -6,13 +6,17 @@
 
 **If you need commercial support**, then contact my **[company](https://orlovskyconsulting.de/)**
 
-So what is [T2 Linux](https://t2linux.com/)? **it is highly customizable source based Linux, further more its really cross compile !**
+## So what is [T2 Linux](https://t2linux.com/)? 
+**It is highly customizable source based Linux, further more its really cross compile !**
 
-**Why your target platform is x86_64 cpu architecture?** There are lots and lots computers in the world, most of them are **x86_64 architecture**, yes there exist other cpu architecture's, IBM mainframe (Z series) cpu are really cool , still my company have limited resources and majority of our clients use only x86_64 platform, so if in your case your cpu architecture is different , then consider **commercial support** then contact my company **[Orlovsky Consulting GbR](https://orlovskyconsulting.de/)**
+### **Why your target platform is x86_64 cpu architecture?** 
+There are lots and lots computers in the world, most of them are **x86_64 architecture**, yes there exist other cpu architecture's, IBM mainframe (Z series) cpu are really cool , still my company have limited resources and majority of our clients use only x86_64 platform, so if in your case your cpu architecture is different , then consider **commercial support** then contact my company **[Orlovsky Consulting GbR](https://orlovskyconsulting.de/)**
 
-**I need feature XYZ add to your baseline custom T2 Linux?** Great contact my company **[Orlovsky Consulting GbR](https://orlovskyconsulting.de/)** for commercial support.
+**I need feature XYZ add to your baseline custom T2 Linux?** 
+Great contact my company **[Orlovsky Consulting GbR](https://orlovskyconsulting.de/)** for commercial support.
 
-**I have found bug issue in your scripts/configs:** Great now go to **official [issues tracker for T2 Linux](https://github.com/rxrbln/t2sde/issues)** and check if it fixed , if not submit your issues at theirs issue tracker! I have no plans for free support of this custom linux version, the files provided as is, use them at your own risk!
+**I have found bug issue in your scripts/configs:** 
+Great now go to **official [issues tracker for T2 Linux](https://github.com/rxrbln/t2sde/issues)** and check if it fixed , if not submit your issues at theirs issue tracker! I have no plans for free support of this custom linux version, the files provided as is, use them at your own risk!
 
 **I would like to redistribute the iso which you build here, am i allowed to do it:** Yes, do it!
 
