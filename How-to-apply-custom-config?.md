@@ -10,6 +10,6 @@ like following: **./scripts/Build-Target -cfg system -job 5-packagename**
 
 After you applied my custom configs, you can even **[compare packages](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/packages)** , **and disable or enable in your build.**
 
-If you get stuck or wish to report issue with my custom config, **please notice i do not provide support** , i do update from time to time my configs, but dont expect that it would be done on constant pace , i have other responsibilities.
+If you get stuck or wish to report issue with my custom configa, **please notice i do not provide support** , i do update from time to time my configs, but dont expect that it would be done on constant pace , i have other responsibilities.
 
 ### Consider this repo as template for your custom t2 linux, my main goal to stay consistent and have stable bridge/backup for **my version of T2 Linux.**
