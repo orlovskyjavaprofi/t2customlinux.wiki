@@ -8,14 +8,20 @@ Now in 2026 , you have not so many options, but with src based distro like T2 Li
 
 ## Example where T2 make sense?
 Ok , you need example, here :
+
 **1. VRSC mining node or any other BTC mining node**
+
 **2. Router**
+
 **3. Tiny Webserver**
+
 **4. Mediaserver**
+
 **5. Emailserver**
+
 **6. Light desktop**
 
-Basically you can build anything what you see in the enterprise world, **but without paying big Linux distros a lot of money!**
+**Basically you can build anything** what you see in the enterprise world (YES EVEN SAP STUFF), **but without paying big Linux distros a lot of money!**
 Having said that, it may require time to adjust how this distro build (month of full time work) , after that and if you have your own infrastructure for building you easy can maintain it.
 
 ## Business question , should we drop our current Linux distro in favor of T2 Linux?
