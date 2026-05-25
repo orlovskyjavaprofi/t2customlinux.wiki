@@ -8,7 +8,7 @@ like following: **./scripts/Build-Target -cfg system -job 5-packagename**
 
 ## Very important i can't guarantee that my desc files will be compatible with upstream versions, that's not why i created this repo! 
 
-After you applied my custom configs, you can even compare packages , **and disable or enable in your build.**
+After you applied my custom configs, you can even **[compare packages](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/packages)** , **and disable or enable in your build.**
 
 If you get stuck or wish to report issue with my custom config, **please notice i do not provide support** , i do update from time to time my configs, but dont expect that it would be done on constant pace , i have other responsibilities.
 
