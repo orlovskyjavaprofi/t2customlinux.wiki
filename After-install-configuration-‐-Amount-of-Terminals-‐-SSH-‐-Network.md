@@ -1,0 +1,1 @@
+# [Use this free guide to configure your freshly installed T2 Linux](https://orlovskyconsulting.de/index.php/interesting-articles/custom-t2-linux/howto-network-ssh-terminals)
