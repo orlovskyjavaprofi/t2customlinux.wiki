@@ -1,3 +1,3 @@
 ## WE ARE NOT OFFICIAL DEVELOPERS OF T2 LINUX! - [TRY ALWAYS THE OFFICIAL REPO OF T2 LINUX](https://github.com/rxrbln/t2sde/)
-**We are not affiliated in any way to the** [official developers of T2 Linux](https://github.com/rxrbln/t2sde/).
-[This is repo of custom T2 Linux version](https://github.com/orlovskyjavaprofi/t2customlinux), should you find any bugs in this version, you need to find the same bug in the [original T2 Linux](https://github.com/orlovskyjavaprofi/t2customlinux) and report to theirs issue tracker, ****don't report bugs to them which you found in our version of custom T2 Linux build!****
+**We are not affiliated in any way to the** **[official developers of T2 Linux](https://github.com/rxrbln/t2sde/)**.
+**[This is repo of custom T2 Linux version](https://github.com/orlovskyjavaprofi/t2customlinux)**, should you find any bugs in this version, you need to find the same bug in the **[original T2 Linux](https://github.com/orlovskyjavaprofi/t2customlinux)** and report to theirs issue tracker, ****don't report bugs to them which you found in our version of custom T2 Linux build!****
