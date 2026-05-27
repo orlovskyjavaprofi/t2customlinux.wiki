@@ -2,6 +2,8 @@
 
 **This build contains only scripts and configs related to x86_64 platform for [T2 Linux](https://t2linux.com/).**
 
+# We are not official developers of T2 Linux, please always try to [build official version of T2 Linux](https://github.com/rxrbln/t2sde/)
+
 **We don't provide support, or give guarantee for the provided files, use it at your own risk!** 
 
 **If you need commercial support**, then contact my **[company](https://orlovskyconsulting.de/)**
