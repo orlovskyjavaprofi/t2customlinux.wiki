@@ -1,0 +1,1 @@
+# [HERE IS FREE GUIDE HOW TO RUN T2 LINUX IN QEMU!](https://orlovskyconsulting.de/index.php/interesting-articles/custom-t2-linux/qemu-t2-linux)
