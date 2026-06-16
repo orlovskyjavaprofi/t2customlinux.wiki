@@ -1,0 +1,1 @@
+**[Here is a step by step guide for configuration of vsftpd server on T2 Linux](https://orlovskyconsulting.de/index.php/interesting-articles/custom-t2-linux/vsftpd-linux)**
