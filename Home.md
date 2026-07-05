@@ -18,7 +18,8 @@ There are lots and lots computers in the world, most of them are **x86_64 archit
 Great contact my company **[Orlovsky Consulting GbR](https://orlovskyconsulting.de/)** for commercial support.
 
 **I have found bug issue in your scripts/configs:** 
-Great now go to **official [issues tracker for T2 Linux](https://github.com/rxrbln/t2sde/issues)** and check if it fixed , if not submit your issues at theirs issue tracker! I have no plans for free support of this custom linux version, the files provided as is, use them at your own risk!
+Great now go to **official [issues tracker for T2 Linux](https://github.com/rxrbln/t2sde/issues)** and check if it fixed , if not submit your issues at theirs issue tracker **(you need to find same bug on theirs build)** ! 
+Currently me and my company have no plans for free support of this custom T2 linux version, the files provided as is, use them at your own risk!
 
 **I would like to redistribute the iso which you build here, am i allowed to do it:** Yes, do it!
 
