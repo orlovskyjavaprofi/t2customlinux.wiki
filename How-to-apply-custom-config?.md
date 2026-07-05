@@ -12,4 +12,12 @@ After you applied my custom configs, you can even **[compare packages](https://g
 
 If you get stuck or wish to report issue with my custom configs, **please notice i do not provide support** , i do update from time to time my configs, but dont expect that it would be done on constant pace , i have other responsibilities.
 
+## Very important!
+You need our custom build scripts look **[at this repo](https://github.com/orlovskyjavaprofi/t2customlinux/tree/main/configs/installscripts)**
+
+copy [build_initrd.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/configs/installscripts/build_initrd.sh) to t2-trunk/target/share/install
+copy  [build_stage2.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/configs/installscripts/build_stage2.sh) to t2-trunk/target/share/install
+
+**If you need our branding that the build which your create was done by our template you can use [init files](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/configs/installscripts/)**
+
 ### Consider this repo as template for your custom t2 linux, my main goal to stay consistent and have stable bridge/backup for **my version of T2 Linux.**
