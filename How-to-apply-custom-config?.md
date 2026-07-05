@@ -15,8 +15,9 @@ If you get stuck or wish to report issue with my custom configs, **please notice
 ## Very important!
 You need our custom build scripts look **[at this repo](https://github.com/orlovskyjavaprofi/t2customlinux/tree/main/configs/installscripts)**
 
-copy [build_initrd.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/configs/installscripts/build_initrd.sh) to t2-trunk/target/share/install
-copy  [build_stage2.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/configs/installscripts/build_stage2.sh) to t2-trunk/target/share/install
+**copy [build_initrd.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/configs/installscripts/build_initrd.sh) to t2-trunk/target/share/install**
+
+**copy  [build_stage2.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/configs/installscripts/build_stage2.sh) to t2-trunk/target/share/install**
 
 **If you need our branding that the build which your create was done by our template you can use [init files](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/configs/installscripts/)**
 
