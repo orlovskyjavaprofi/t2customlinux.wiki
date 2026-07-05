@@ -31,7 +31,7 @@ In order to build our version of T2 Linux , you need our custom build scripts lo
 
 [setupdropbear.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/ExternalServersConfigs/setupdropbear.sh) create directory for dropbear keys , assumption that you already installed dropbear otherwise it wont work!
 
-**[ftpusersetup.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/ExternalServersConfigs/ftpusersetup.sh)** this creates necessary directory and user for accessing ftp , basically you don't need to type per hand stuff anymore , installation of vsftpd should be done exactly as explained the **[vsftpd installation guide](https://orlovskyconsulting.de/index.php/interesting-articles/custom-t2-linux/vsftpd-linux)**
+**[ftpusersetup.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/ExternalServersConfigs/ftpusersetup.sh)** this creates necessary directory and user for accessing ftp , basically you don't need to type per hand stuff anymore , installation of vsftpd should be done exactly as explained in the **[vsftpd installation guide](https://orlovskyconsulting.de/index.php/interesting-articles/custom-t2-linux/vsftpd-linux)**
 
 **If you need our branding that the build which your create was done by our template you can use [init files](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/configs/installscripts/)**
 
