@@ -24,7 +24,7 @@ Currently me and my company have no plans for free support of this custom T2 lin
 **I would like to redistribute the iso which you build here, am i allowed to do it:** Yes, do it!
 
 **Why you have created this repo, since everything can be committed to upstream ?**
-I need to have my own repo, its way faster and honestly T2 tend to be "rolling out", before everything builds **it fails**, so i needed to have some sort a **stability bridge** and from time to time i consider to commit my suggestion to official t2 trunk, this repo **is my backup strategy.**
+I need to have my own repo, its way faster and honestly T2 tend to be "rolling out", before everything builds **it fails**, so i needed to have some sort a **stability bridge** , this repo **is my backup strategy and prototype to show what me and my company can do with it!**
 
 **Why do you build own custom Linux distro?** Because its a lot of fun! ;) Additionally i fed up with major distro's in enterprise world and they contracts which "lock in" my clients, Linux provides freedom of choice , that in 20 years of Linux kind of get lost.
 
