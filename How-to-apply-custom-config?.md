@@ -21,7 +21,7 @@ In order to build our version of T2 Linux , you need our custom build scripts lo
 
 # Additionally you can use our tools for improved building experience:
 
-**[t2inst.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/ExternalServersConfigs/t2inst.sh) installs package into your host , this is needed for building toolchain first!**
+**[t2inst.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/ExternalServersConfigs/t2inst.sh) installs package into your host , this is needed for building toolchain first! Example: t2inst.sh dropbear** 
 
 **[createimage.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/ExternalServersConfigs/createimage.sh) this creates custom t2 linux image and kick so to speak build pipeline**
 
