@@ -25,7 +25,7 @@ In order to build our version of T2 Linux , you need our custom build scripts lo
 
 **[createimage.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/ExternalServersConfigs/createimage.sh) this creates custom t2 linux image and kick so to speak build pipeline**
 
-**[createcustomt2linuxiso.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/ExternalServersConfigs/createcustomt2linuxiso.sh) this creates iso**
+**[createcustomt2linuxiso.sh](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/ExternalServersConfigs/createcustomt2linuxiso.sh) this creates iso of your finale custom t2 linux image**
 
 ## Even more tools?
 
