@@ -6,8 +6,11 @@
 
 ## Here our official statement about communication with [upstream of T2 Linux dev team](https://github.com/rxrbln/t2sde)
 **Orlovsky Consulting GbR continues to support the T2 Linux open-source project.**
+
 **We are open to constructive collaboration with René Rebe and ExactCODE GmbH.**
+
 **We will continue to create and release our own builds based on T2 Linux, as this aligns with the open-source model of development.**
+
 **In discussions with clients, at conferences, and in public, we will always clearly state that we merely create our own builds and that the development of T2 Linux is carried out by René Rebe and his team at ExactCODE GmbH.**
 
 ### Should future push us in separate development routes?
