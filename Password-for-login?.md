@@ -1,1 +1,2 @@
 Default password is **password**
+Should your run in some issues , you can always boot from default T2 Linux iso and put it into recovery mode , **[this repair guide take your further!](https://orlovskyconsulting.de/index.php/interesting-articles/custom-t2-linux/linux-repair-guide)**
