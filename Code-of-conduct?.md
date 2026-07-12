@@ -1,0 +1,1 @@
+# We dont have a formal code of conduct , but we have our [code of ethics](https://github.com/orlovskyjavaprofi/t2customlinux/blob/main/CodeOfEthics.md)
