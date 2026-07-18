@@ -1,8 +1,9 @@
 # Here you can read important notes about all releases (newer releases always at top)
 
+## Release: 0.2 custom generic version
+
 [Watch the video about this release](https://youtu.be/5lWsozTy8iU)
 
-## Release: 0.2 custom generic version
 There some issues with grub bootloader installation , read guide about solving grub issues https://orlovskyconsulting.de/index.php/interesting-articles/custom-t2-linux/grub-install-linux
 Quemu installation works too, but you need manually via grub console boot the installation, the reason behind of it , some grub unable to install the loader, yes i know about different Quemu features.
 Still if you need install on quemu you need install grub2 manually **[as described in the article](https://orlovskyconsulting.de/index.php/interesting-articles/custom-t2-linux/grub-install-linux)**.
