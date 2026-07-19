@@ -1,5 +1,6 @@
 # Welcome to the t2customlinux wiki! - **BUILD BY [Orlovsky Consulting GbR](https://orlovskyconsulting.de)**
 
+# All administrative information about custom T2 Linux build you can find on [official project page](https://orlovskyjavaprofi.github.io/t2customlinux/posts/post2.html)
 **This build contains only scripts and configs related to x86_64 platform for [T2 Linux](https://t2linux.com/).**
 
 # We are not official developers of T2 Linux, please always try to [build official version of T2 Linux](https://github.com/rxrbln/t2sde/)
